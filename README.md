@@ -94,7 +94,10 @@ These metrics allow the dashboard to evaluate both revenue generation and profit
 
 ## Dashboard Preview
 
-![Chocolate Sales Analysis Dashboard](reports/chocolate_sales_dashboard.png)
+
+## 📊 Dashboard
+
+![Chocolate Sales Dashboard](reports/Chocolate_sales_dashboard.png)
 
 ## Repository Structure
 
